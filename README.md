@@ -31,6 +31,7 @@ These servers aim to demonstrate MCP features and the TypeScript and Python SDKs
 - **[Memory](https://github.com/modelcontextprotocol/servers/tree/main/src/memory)** - Knowledge graph-based persistent memory system
 - **[Sequential Thinking](https://github.com/modelcontextprotocol/servers/tree/main/src/sequentialthinking)** - Dynamic and reflective problem-solving through thought sequences
 - **[Time](https://github.com/modelcontextprotocol/servers/blob/main/src/time)** - Time and timezone conversion capabilities
+- [Veselo AI](https://github.com/KOLAYDER69/veselo-ai) - Unified OpenAI-compatible AI API gateway (209+ LLM, image, video, and TTS models) with a hosted remote OAuth 2.1 MCP server (`https://veselo.ai/mcp`, `ai.veselo/mcp`).
 
 ## Official Servers
 
